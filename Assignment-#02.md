@@ -1,6 +1,7 @@
 1. Get a shapefile for any area in Korea
 
 (1) 국가공간정보포털에서 부산의 행정구역시군구_경계에 대한 shp 파일(LARD_ADM_SECT_SGG_26)을 다운로드
+![image](https://github.com/go2002hy/hello/assets/143974764/a6a7e325-8712-47bb-9f5e-8e2960ecc6f0)
 
 (2) QGIS에 shp 파일(LARD_ADM_SECT_SGG_26)과 OpenStreetMap 불러옴
 
